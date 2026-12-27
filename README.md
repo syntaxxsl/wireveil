@@ -13,6 +13,10 @@ WireVeil is a fast, lightweight, keyboard-driven terminal MITM HTTP/HTTPS proxy 
 - Headless mode for scripts and CI.
 - Pure Go build with no CGO.
 
+## HAR Export
+
+Exported `.har` files can be analyzed directly in [TraceLens](https://github.com/syntaxxsl/tracelens) ([live demo](https://syntaxxsl.github.io/tracelens/)).
+
 ## Architecture
 
 ```
