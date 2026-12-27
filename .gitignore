@@ -1,0 +1,23 @@
+# Binaries
+wireveil
+*.exe
+*.test
+
+# Build output
+dist/
+
+# Environment
+.env
+.env.*
+
+# Test dumps
+*.har
+
+# CA / certs
+*.pem
+*.crt
+*.key
+ca/
+
+# OS
+.DS_Store
